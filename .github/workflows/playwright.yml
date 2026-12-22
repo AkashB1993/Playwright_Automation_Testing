@@ -27,8 +27,7 @@
 #         retention-days: 30
 
 
-
-name: Playwright Tests
+name: Playwright Tests - UI 
 
 on:
   push:
