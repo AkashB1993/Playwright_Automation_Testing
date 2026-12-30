@@ -36,6 +36,8 @@ export class BasePage {
         return element.isVisible();
     }
 
+
+    
     async count(locator) {
         return this._resolve(locator).count();
     }
