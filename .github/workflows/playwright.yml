@@ -27,14 +27,13 @@
 #         retention-days: 30
 
 
-
-name: Playwright Tests
+name: Playwright Tests - UI 
 
 on:
   push:
-    branches: [main]
+    branches: [add-test-cases]
   pull_request:
-    branches: [main]
+    branches: [add-test-cases]
 
 jobs:
   test:
