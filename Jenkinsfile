@@ -6,8 +6,9 @@
             nodejs 'Node20'
         }
 
+
         parameters {
-            choice(name: 'BRANCH', choices: ['master', 'develop'], description: 'Select Git branch')
+            choice(name: 'BRANCH', choices: ['main', 'add-test-cases'], description: 'Select Git branch')
             choice(name: 'ENVIRONMENT', choices: ['qa', 'dev', 'staging'], description: 'Environment to test')
             choice(name: 'BROWSER', choices: ['all', 'chromium', 'firefox', 'webkit'], description: 'Browser to execute tests on')
             choice(name: 'SUITE', choices: ['all', 'smoke', 'regression'], description: 'Test suite to execute')
@@ -32,7 +33,7 @@
                     echo "Checking out branch: ${params.BRANCH}"
                     git branch: params.BRANCH,
                         credentialsId: 'github-credentials',
-                        url: 'https://github.com/AkashB1993/UI_Automation_with_CICD.git'
+                        url: 'https://github.com/AkashB1993/Playwright_Automation_Testing.git'
                 }
             }
 
